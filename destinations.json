@@ -1,0 +1,226 @@
+[
+  {
+    "id": "republic-square",
+    "category": "landmark",
+    "region": "yerevan",
+    "minutes": 45,
+    "query": "Republic Square, Yerevan, Armenia",
+    "source": "https://www.visityerevan.am/places/details/80/en/",
+    "name": [
+      "Republic Square",
+      "Հանրապետության հրապարակ",
+      "Площадь Республики"
+    ],
+    "address": [
+      "Republic Square, Kentron, Yerevan",
+      "Հանրապետության հրապարակ, Կենտրոն, Երևան",
+      "Площадь Республики, Кентрон, Ереван"
+    ],
+    "description": [
+      "An easy starting point for discovering central Yerevan. Look at the stone façades, then choose a nearby museum or a slower walk through the surrounding streets.",
+      "Հարմար մեկնակետ՝ Երևանի կենտրոնը բացահայտելու համար։ Դիտիր քարե ճակատները, ապա ընտրիր մոտակա թանգարան կամ հանգիստ զբոսանք հարակից փողոցներով։",
+      "Удобная отправная точка для знакомства с центром Еревана. Рассмотрите каменные фасады, затем выберите ближайший музей или спокойную прогулку по соседним улицам."
+    ],
+    "tip": [
+      "Use the square name for navigation; it is a public space, not a numbered building. Fountain performances are not guaranteed by this guide.",
+      "Նավարկման համար օգտագործիր հրապարակի անունը․ սա հանրային տարածք է, ոչ թե համարակալված շենք։ Ուղեցույցը չի երաշխավորում շատրվանների ներկայացումների անցկացումը։",
+      "Для навигации используйте название площади: это общественное пространство, а не здание с номером. Путеводитель не гарантирует проведение шоу фонтанов."
+    ]
+  },
+  {
+    "id": "cascade",
+    "category": "art",
+    "region": "yerevan",
+    "minutes": 90,
+    "query": "Cafesjian Center for the Arts, 10 Tamanyan Street, Yerevan, Armenia",
+    "source": "https://www.cmf.am/en/contact-us",
+    "name": [
+      "Cascade & Cafesjian Center",
+      "Կասկադ և Գաֆեսճեան կենտրոն",
+      "Каскад и Центр Гафесчяна"
+    ],
+    "address": [
+      "10 Tamanyan Street, Yerevan",
+      "Թամանյան փողոց 10, Երևան",
+      "Улица Таманяна, 10, Ереван"
+    ],
+    "description": [
+      "Combine an outdoor sculpture walk with the terraced architecture of the Cascade. An indoor exhibition can be a separate stop, depending on the center’s current visitor arrangements.",
+      "Համադրիր քանդակների բացօթյա դիտումը Կասկադի դարավանդներով ճարտարապետության հետ։ Փակ ցուցահանդեսը կարող է առանձին կանգառ լինել՝ կենտրոնի ընթացիկ պայմաններին համապատասխան։",
+      "Совместите прогулку среди скульптур с террасной архитектурой Каскада. Выставка внутри может стать отдельной остановкой в зависимости от текущих условий посещения."
+    ],
+    "tip": [
+      "Navigate to the Tamanyan Street entrance. Ask the center about step-free access and indoor opening hours before planning a gallery visit.",
+      "Քարտեզում ընտրիր Թամանյան փողոցի մուտքը։ Ցուցասրահ այցելելուց առաջ կենտրոնից ճշտիր առանց աստիճանների հասանելիությունը և աշխատանքային ժամերը։",
+      "Выбирайте вход со стороны улицы Таманяна. Перед визитом уточните у центра доступ без ступеней и часы работы внутренних галерей."
+    ]
+  },
+  {
+    "id": "vernissage",
+    "category": "market",
+    "region": "yerevan",
+    "minutes": 60,
+    "query": "Vernissage Market, Hanrapetutyan Street, Yerevan, Armenia",
+    "source": "https://visityerevan.am/places/details/325/en/",
+    "name": [
+      "Vernissage craft market",
+      "Վերնիսաժի արհեստների շուկա",
+      "Рынок ремёсел Вернисаж"
+    ],
+    "address": [
+      "Hanrapetutyan Street area, near Republic Square metro, Yerevan",
+      "Հանրապետության փողոցի հատված, Հանրապետության հրապարակի մետրոյի մոտ, Երևան",
+      "Район улицы Анрапетутян, рядом с метро «Площадь Республики», Ереван"
+    ],
+    "description": [
+      "Browse handmade objects, souvenirs and art in this open-air market. Ask about materials and makers, compare a few stalls and leave room in your bag for fragile purchases.",
+      "Բացօթյա շուկայում դիտիր ձեռագործ իրեր, հուշանվերներ և արվեստի գործեր։ Հարցրու նյութերի ու հեղինակների մասին, համեմատիր տաղավարները և տեղ թող փխրուն գնումների համար։",
+      "Рассмотрите изделия ручной работы, сувениры и искусство на открытом рынке. Спросите о материалах и мастерах, сравните прилавки и подумайте об упаковке хрупких покупок."
+    ],
+    "tip": [
+      "This is the handicrafts Vernissage, not the painters’ market in Saryan Park. Use the market name as the map destination and confirm current trading activity locally.",
+      "Սա արհեստների Վերնիսաժն է, ոչ թե Սարյանի պուրակի նկարիչների շուկան։ Քարտեզում օգտագործիր շուկայի անունը և տեղում ճշտիր առևտրի ընթացիկ պայմանները։",
+      "Это ремесленный Вернисаж, а не рынок художников в парке Сарьяна. Укажите название рынка в карте и уточните текущую торговую активность на месте."
+    ]
+  },
+  {
+    "id": "matenadaran",
+    "category": "museum",
+    "region": "yerevan",
+    "minutes": 90,
+    "query": "Matenadaran, 53 Mashtots Avenue, Yerevan, Armenia",
+    "source": "https://matenadaran.am/en/matenadaran/home/",
+    "name": [
+      "Matenadaran",
+      "Մատենադարան",
+      "Матенадаран"
+    ],
+    "address": [
+      "53 Mashtots Avenue, Yerevan",
+      "Մաշտոցի պողոտա 53, Երևան",
+      "Проспект Маштоца, 53, Ереван"
+    ],
+    "description": [
+      "Explore Armenian manuscript culture through the museum of the Mesrop Mashtots Institute. Choose this stop when you want a focused indoor visit rather than another quick photo stop.",
+      "Ծանոթացիր հայկական ձեռագրական մշակույթին Մեսրոպ Մաշտոցի անվան ինստիտուտի թանգարանում։ Ընտրիր այս կանգառը, եթե ցանկանում ես բովանդակալից թանգարանային այց, ոչ թե միայն արագ լուսանկար։",
+      "Познакомьтесь с армянской рукописной культурой в музее Института имени Месропа Маштоца. Выберите это место для вдумчивого музейного визита, а не только короткой остановки ради фотографии."
+    ],
+    "tip": [
+      "Check museum admission, tour language and opening days on the official website. Museum visitor arrangements may differ from the research institute’s working schedule.",
+      "Պաշտոնական կայքում ճշտիր մուտքի պայմանները, շրջայցի լեզուն և աշխատանքային օրերը։ Թանգարանի այցելության պայմանները կարող են տարբերվել գիտահետազոտական ինստիտուտի աշխատանքային գրաֆիկից։",
+      "Проверьте условия входа, язык экскурсии и дни работы на официальном сайте. Режим посещения музея может отличаться от рабочего расписания исследовательского института."
+    ]
+  },
+  {
+    "id": "history-museum",
+    "category": "museum",
+    "region": "yerevan",
+    "minutes": 120,
+    "query": "History Museum of Armenia, 4 Republic Square, Yerevan, Armenia",
+    "source": "https://historymuseum.am/en/contacts/",
+    "name": [
+      "History Museum of Armenia",
+      "Հայաստանի պատմության թանգարան",
+      "Музей истории Армении"
+    ],
+    "address": [
+      "4 Republic Square, Yerevan",
+      "Հանրապետության հրապարակ 4, Երևան",
+      "Площадь Республики, 4, Ереван"
+    ],
+    "description": [
+      "Make time for a museum visit alongside your walk through Republic Square. This stop is a useful way to add historical context to the buildings and places you encounter outside.",
+      "Հանրապետության հրապարակում զբոսանքը համադրիր թանգարան այցելելու հետ։ Այս կանգառը կօգնի պատմական համատեքստով լրացնել դրսում տեսած շենքերի ու վայրերի մասին պատկերացումներդ։",
+      "Дополните прогулку по площади Республики посещением музея. Эта остановка поможет добавить исторический контекст к зданиям и местам, которые вы видите на городских улицах."
+    ],
+    "tip": [
+      "Confirm the current exhibitions, ticket conditions and visitor entrance with the museum. The address is a building on the square, not the whole square itself.",
+      "Թանգարանից ճշտիր ընթացիկ ցուցահանդեսները, տոմսերի պայմանները և այցելուների մուտքը։ Հասցեն վերաբերում է հրապարակում գտնվող շենքին, ոչ թե ամբողջ հրապարակին։",
+      "Уточните текущие выставки, условия билетов и вход для посетителей у музея. Адрес относится к зданию на площади, а не ко всей площади."
+    ]
+  },
+  {
+    "id": "garni",
+    "category": "landmark",
+    "region": "kotayk",
+    "minutes": 60,
+    "query": "Garni Temple, Garni, Kotayk, Armenia",
+    "source": "https://armenia.travel/places-to-go/kotayk/",
+    "name": [
+      "Garni Temple",
+      "Գառնիի տաճար",
+      "Храм Гарни"
+    ],
+    "address": [
+      "Garni village, Kotayk Province, Armenia",
+      "Գառնի գյուղ, Կոտայքի մարզ, Հայաստան",
+      "Село Гарни, Котайкская область, Армения"
+    ],
+    "description": [
+      "See the colonnaded temple at Garni and make time to appreciate its setting. Pair it with Geghard for a regional outing if your transport and available daylight allow.",
+      "Այցելիր Գառնիի սյունազարդ տաճարը և ժամանակ հատկացրու նաև շրջակա միջավայրին։ Եթե տրանսպորտն ու օրվա տևողությունը թույլ են տալիս, այցը համադրիր Գեղարդի հետ։",
+      "Посетите храм с колоннадой в Гарни и уделите время его окружению. Если транспорт и световой день позволяют, объедините его с Гегардом в одной загородной поездке."
+    ],
+    "tip": [
+      "Navigate to Garni Temple, not simply Garni village. Arrange both outward and return transport. The time shown is time at the site and excludes travel from Yerevan.",
+      "Քարտեզում ընտրիր Գառնիի տաճարը, ոչ թե պարզապես Գառնի գյուղը։ Նախապես կազմակերպիր գնալու և վերադառնալու տրանսպորտը։ Նշված ժամանակը չի ներառում Երևանից ճանապարհը։",
+      "В карте выбирайте храм Гарни, а не просто село. Заранее организуйте дорогу туда и обратно. Указанное время относится к осмотру и не включает путь из Еревана."
+    ]
+  },
+  {
+    "id": "geghard",
+    "category": "monastery",
+    "region": "kotayk",
+    "minutes": 60,
+    "query": "Geghard Monastery, Kotayk, Armenia",
+    "source": "https://armenia.travel/places-to-go/kotayk/",
+    "name": [
+      "Geghard Monastery",
+      "Գեղարդի վանք",
+      "Монастырь Гегард"
+    ],
+    "address": [
+      "Upper Azat Valley, Kotayk Province, Armenia",
+      "Ազատի վերին հովիտ, Կոտայքի մարզ, Հայաստան",
+      "Верхняя долина Азата, Котайкская область, Армения"
+    ],
+    "description": [
+      "Discover a monastery complex partly carved into rock, set within the Upper Azat Valley. Give the architecture and quiet interior spaces time rather than treating the visit as a brief photo stop.",
+      "Բացահայտիր ժայռի մեջ մասամբ փորված վանական համալիրը Ազատի վերին հովտում։ Ժամանակ տրամադրիր ճարտարապետությանն ու հանգիստ ներքին տարածքներին՝ միայն լուսանկարվելով չսահմանափակվելու համար։",
+      "Откройте монастырский комплекс, частично высеченный в скале, в верхней долине Азата. Уделите время архитектуре и тихим внутренним пространствам, не ограничиваясь фотографией."
+    ],
+    "tip": [
+      "Use the monastery name in navigation. Follow the site’s worship and photography rules, and confirm access needs before departure. Do not treat the regional route as a city walking route.",
+      "Նավարկման համար օգտագործիր վանքի անունը։ Հետևիր աղոթքի և լուսանկարելու տեղական կանոններին, նախապես ճշտիր հասանելիությունը։ Մարզային երթուղին մի դիտարկիր որպես քաղաքային քայլարշավ։",
+      "Используйте название монастыря для навигации. Соблюдайте правила богослужения и съёмки, заранее уточните доступность. Загородный маршрут не следует считать городской пешей прогулкой."
+    ]
+  },
+  {
+    "id": "khor-virap",
+    "category": "monastery",
+    "region": "ararat",
+    "minutes": 60,
+    "query": "Khor Virap Monastery, Ararat Province, Armenia",
+    "source": "https://armenia.travel/destination/khor-virap-monastery/",
+    "name": [
+      "Khor Virap Monastery",
+      "Խոր Վիրապի վանք",
+      "Монастырь Хор Вирап"
+    ],
+    "address": [
+      "Khor Virap, Ararat Province, Armenia",
+      "Խոր Վիրապ, Արարատի մարզ, Հայաստան",
+      "Хор Вирап, Араратская область, Армения"
+    ],
+    "description": [
+      "Visit a monastery closely associated with Armenia’s Christian heritage and views toward Mount Ararat. Treat the landscape as part of the experience while remembering that visibility depends on the weather.",
+      "Այցելիր Հայաստանի քրիստոնեական ժառանգության հետ կապված վանքն ու վայելիր Արարատի ուղղությամբ բացվող տեսարանը։ Բնապատկերը այցի մասն է, սակայն տեսանելիությունը կախված է եղանակից։",
+      "Посетите монастырь, связанный с христианским наследием Армении, и виды в сторону Арарата. Пейзаж — часть впечатления, но видимость зависит от погоды."
+    ],
+    "tip": [
+      "Plan a separate regional outing with return transport. Open the named monastery destination in your map app and confirm the road route before leaving; this guide does not provide live road conditions.",
+      "Պլանավորիր առանձին մարզային այց՝ վերադարձի տրանսպորտով։ Քարտեզում բացիր հենց վանքը և մեկնելուց առաջ ստուգիր ճանապարհային երթուղին։ Ուղեցույցը ճանապարհների ընթացիկ վիճակը չի ցուցադրում։",
+      "Планируйте отдельную загородную поездку с обратным транспортом. Откройте именно монастырь в карте и проверьте дорожный маршрут перед выездом: здесь нет данных о текущем состоянии дорог."
+    ]
+  }
+]
